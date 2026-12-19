@@ -1,0 +1,15 @@
+cd /d C:\MyUltron
+(
+echo openai
+echo faster-whisper
+echo openwakeword
+echo pyaudio
+echo edge-tts
+echo pygame
+echo pyautogui
+echo mss
+echo pillow
+echo numpy
+echo pynput
+echo "av<19"
+) > requirements.txt
